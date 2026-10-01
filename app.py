@@ -81,7 +81,7 @@ def main() -> None:
     Main Streamlit application execution block.
     """
     st.set_page_config(page_title="Conversational RAG Chatbot", layout="wide")
-    
+
     CUSTOM_CSS = """
     <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
