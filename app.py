@@ -24,6 +24,7 @@ from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_groq import ChatGroq
 from langchain_huggingface import HuggingFaceEndpointEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+
 from rag_core import private_collection_name, safe_filename, uploads_fingerprint
 
 CUSTOM_CSS = """
@@ -308,9 +309,7 @@ def main() -> None:
         ]
     )
     question_answer_chain = create_stuff_documents_chain(llm, qa_prompt)
-    rag_chain = create_retrieval_chain(
-        history_aware_retriever, question_answer_chain
-    )
+    rag_chain = create_retrieval_chain(history_aware_retriever, question_answer_chain)
 
     conversational_rag_chain = RunnableWithMessageHistory(
         rag_chain,
