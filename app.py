@@ -27,7 +27,6 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from rag_core import private_collection_name, safe_filename, uploads_fingerprint
 
-
 CUSTOM_CSS = """
 <style>
 /* Hallmark & UI/UX Pro Max Design System · Modern Conversational Workspace
