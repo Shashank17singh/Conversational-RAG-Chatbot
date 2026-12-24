@@ -7,9 +7,15 @@ A Retrieval-Augmented Generation web application that lets you chat with your PD
 
 ---
 
+## Verified scope and validation
+
+- **Functional / data scope:** Accepts uploaded PDFs, maintains conversational history and retrieves document chunks before answering; see [app.py](app.py) and [rag_core.py](rag_core.py). Corpus size depends on user uploads, so there is no fixed bundled evaluation dataset.
+- **Automated validation:** 8 pytest tests passed ([GitHub Actions run, 2026-12-18](https://github.com/Shashank17singh/Conversational-RAG-Chatbot/actions/runs/50376085808), commit `4b3579b`). No measured statement or branch coverage percentage was verified.
+- **Measurement limits:** No recorded answer-quality evaluation, end-to-end latency, or throughput benchmark was found. Retrieval grounding reduces risk but does not guarantee hallucination-free answers.
+
 ## Overview
 
-Conversational RAG Chatbot turns dense, static PDF documents into interactive conversational partners. Leveraging LangChain orchestration, Hugging Face embeddings, ChromaDB vector indexing, and Groq LLM inference, the system reformulates user questions based on conversation history and retrieves semantically relevant context chunks to answer inquiries accurately without hallucinations.
+Conversational RAG Chatbot turns dense, static PDF documents into interactive conversational partners. Leveraging LangChain orchestration, Hugging Face embeddings, ChromaDB vector indexing, and Groq LLM inference, the system reformulates user questions based on conversation history and retrieves semantically relevant context chunks to generate answers grounded in retrieved context.
 
 ---
 
@@ -79,7 +85,7 @@ Groq LLM (openai/gpt-oss-20b)
 | **Conversational Memory** | Preserves context across multi-turn dialogues by reformulating ambiguous follow-ups |
 | **Local Embedding Pipeline** | Uses Hugging Face `all-MiniLM-L6-v2` embeddings for private vector representations |
 | **ChromaDB Indexing** | Fast, local vector store management with similarity search scoring |
-| **Sub-Second LLM Inference** | High-throughput generation powered by Groq cloud endpoints |
+| **Hosted LLM Inference** | Generation powered by Groq cloud endpoints |
 | **Session Isolation** | Clean per-session chat history separation inside Streamlit |
 
 ---
