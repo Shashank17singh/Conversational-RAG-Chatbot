@@ -1,6 +1,21 @@
-# Conversational RAG Chatbot
+<div align="center">
 
-A Retrieval-Augmented Generation web application that lets you chat with your PDFs with conversational memory.
+# Conversational RAG Chatbot - Memory-Aware PDF Q&A
+
+**A Retrieval-Augmented Generation web application built with LangChain, ChromaDB, HuggingFace Embeddings, and Groq to chat with PDFs**
+
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-RAG%20Memory-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Embeddings-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Store-FF6F00?style=for-the-badge&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-LLM%20Synthesis-F55036?style=for-the-badge&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+</div>
+
+---
+
+![Conversational RAG Chatbot System Architecture](Conversational-RAG-Chatbot.jpg)
 
 > **Live Deployments:**
 > * **Interactive Streamlit App:** [conversational-rag-chatbot-pdf.streamlit.app](https://conversational-rag-chatbot-pdf.streamlit.app/)
